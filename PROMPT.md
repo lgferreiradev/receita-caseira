@@ -9,7 +9,7 @@ Atue como estúdio de design + engenharia front-end + SEO local. Entregue um sit
 - **Mais de 25 anos** em Uberaba, empresa de família
 - **Atende atacado e varejo**
 - **Endereço:** R. Inglaterra, 784 – Jardim Bela Vista, Uberaba – MG, 38070-370
-- **Telefone/WhatsApp:** (34) 3313-4798
+- **Telefone/WhatsApp:** (34) 99762-3945
 - **Horário:** segunda a sexta, 08:00–17:00 · sábado e domingo fechado
 - **Instagram:** @receitacaseiraa_ (confirmar grafia — a fachada mostra "receitacaseira_")
 
